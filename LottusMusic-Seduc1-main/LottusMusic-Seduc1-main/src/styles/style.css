@@ -1,0 +1,349 @@
+@import url(./global.css);
+
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: var(--color-dark);
+    padding: 15px 0;
+    border-bottom: 2px solid var(--color-primary);
+}
+ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+li a{
+
+    color: var(--color-light);
+    text-decoration: none;
+    --font-body: "Inter", sans-serif;
+    font-family: var(--font-body);
+
+}
+
+.btn-primary{
+    background-color: var(--color-primary);
+    padding: 10px 20px;
+    border-radius: 10px;
+    color: var(--color-light);
+    text-decoration: none;
+    font-family: var(--font-body);
+    
+}
+
+.btn-outline{
+    border: 1px solid var(--color-light);
+    padding: 10px 20px;
+    border-radius: 10px;
+    color:var(--color-light);
+    text-decoration: none;
+    font-family: var(--font-body);
+}
+.main-content .btn-primary{
+   display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 90px;
+    background-color: var(--color-LottusNight);
+    padding: 90px 0;
+}
+
+h1{
+    color: var(--color-light);
+    font-size: var(--font-size-h1);
+    font-family: var(--font-title);
+    font-weight: 400;
+    line-height: 64px;
+}
+
+.text-highlight{
+    color: var(--color-primary);
+}
+.main-content p{
+    color: var(--color-light);
+    font-size: var(--font-size-body);
+    width: 476px;
+    font-family: var(--font-body);
+
+}
+
+.main-content{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.main-content nav{
+    display: flex;
+    gap: 10px;
+}
+
+.section-statistis{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 130px;
+    background-color: var(--color-LottusBerry);
+    padding: 20px 0;
+}
+
+.section-statistis h2{
+    font-weight: 400;
+    color: var(--color-light);
+    font-size: var(--font-size-h2);
+    font-family: var(--font-title);
+}
+
+.section-statistis p{
+    color: var(--color-light);
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+}
+
+.section-statistis div{
+    text-align: center  ;
+}
+
+.section-records{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    align-items: center;
+    background-color: var(--color-LottusNight);
+    padding: 90px 0;
+}
+
+.section-records h2{
+    color: var(--color-light);
+    font-size: var(--font-size-h2);
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+
+.records-container{
+    display: flex;
+    gap: 40px;
+}
+
+.records-card{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+
+}
+
+.records-card h3{
+    color: var(--color-light);
+    font-size: var(--font-size-h6);
+    font-family: var(--font-title);
+    font-weight: 400;
+
+}
+
+.section-highLights{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 0;
+    background-color: var(--color-LottusDusk);
+}
+
+.highlights-content{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.highlights-content h2{
+    color: var(--color-light);
+    font-size: var(--font-size-h2);
+    font-weight: 400;
+    font-family: var(--font-title);
+}
+
+.highlights-content p{
+    color: var(--color-light);
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+    width: 494px;
+}
+
+.highlights-content nav{
+    display: flex;
+    gap: 10px;
+}
+
+.highlights-content .btn-primary{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.section-plan{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+    padding: 80px 0;
+    background-color: var(--color-LottusNight);
+}
+
+.section-plan h2{
+    color: var(--color-light);
+    font-size: var(--font-size-h2);
+    font-weight: 400;
+    font-family: var(--font-title);
+}
+
+.container-cards-plan{
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+}
+.card-plan{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    background-color: var(--color-LottusDusk);
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.plan-descriptions{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.plan-descriptions h3{
+    font-size: var(--font-size-h6);
+    color: var(--color-light);
+    font-family: var(--font-title);
+    font-weight: 400;
+    border-bottom: 1px solid var(--color-light);
+}
+
+.plan-descriptions h4{
+    color: var(--color-light);
+    font-size: var(--font-size-h3);
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+
+.plan-descriptions h4 small, .plan-descriptions h4 span{
+    font-size: var(--font-size-body);
+    font-family: var(--font-body);
+}
+.plan-descriptions h4 span{
+    color: var(--color-primary);
+}
+.plan-benefits{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.benefits-item{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.benefits-item p{
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+    color: var(--color-light);
+    font-weight: 400;
+}
+
+.card-plan button{
+    padding: 10px 65px;
+    background-color: var(--color-primary);
+    color: var(--color-light);
+    font-family: var(--font-body);
+    font-weight: 400;
+    font-size: var(--font-size-body);
+    border-radius: 5px;
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 200px;
+    padding: 70px 0;
+    background-color: var(--color-dark);
+}
+
+.copyright{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.copyright p{
+    color: var(--color-light);
+    font-size: var(--font-size-body);
+    font-family: var(--font-body);
+    width: 250px;
+}
+
+.footer-navigation{
+    display: flex;
+    gap: 50px;
+}
+
+.footer-navigation h2{
+    color: var(--color-light);
+    font-family: var(--font-title);
+    font-size: var(--font-size-h6);
+    font-weight: 400;
+}
+
+.footer-navigation-content{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.footer-navigation-itens{
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-navigation-content{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.footer-navigation-content p{
+    color: var(--color-light);
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+    width: 212px;
+}
+
+.social-content{
+    display: flex;
+    gap: 10px;
+}
+
+.social-content img{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50px;
+    background-color: var(--color-primary);
+    padding: 5px;
+}
